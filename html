@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>3RD YEAR CSE THOGUTHI – Voting Portal</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/emailjs-com@3/dist/email.min.js"></script>
+</head>
+
+<body>
+  <h1>🗳️ 3RD YEAR CSE THOGUTHI – Voting Portal</h1>
+
+  <div class="container">
+    
+    <!-- Candidate 1 -->
+    <div class="card">
+      <h2>🔔 MANI MUNAETRAE KAZHAGAM</h2>
+      <p>Candidate: Perumal</p>
+      <button onclick="vote('Perumal')">Vote</button>
+    </div>
+
+    <!-- Candidate 2 -->
+    <div class="card">
+      <h2>🐘 MAMA MUNAETRAE KAZHAGAM</h2>
+      <p>Candidate: Kartick</p>
+      <button onclick="vote('Kartick')">Vote</button>
+    </div>
+
+  </div>
+
+  <!-- Receipt Image -->
+  <canvas id="receiptCanvas" style="display:none;"></canvas>
+
+  <!-- Admin Section -->
+  <div class="admin">
+    <h2>🔐 Admin Login</h2>
+    <input type="email" id="adminEmail" placeholder="Email">
+    <input type="password" id="adminPass" placeholder="Password">
+    <button onclick="adminLogin()">Login</button>
+
+    <div id="dashboard" style="display:none;">
+      <h3>📊 Results</h3>
+      <canvas id="pieChart"></canvas>
+      <canvas id="barChart"></canvas>
+    </div>
+  </div>
+
+  <footer>© Made by KISHORE V </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
