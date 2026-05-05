@@ -1,0 +1,53 @@
+body {
+  background: linear-gradient(135deg, #0f2027, #2c5364);
+  color: white;
+  font-family: Arial;
+  text-align: center;
+}
+
+h1 {
+  margin-top: 20px;
+}
+
+.container {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  margin-top: 40px;
+}
+
+.card {
+  width: 250px;
+  padding: 20px;
+  border-radius: 20px;
+  backdrop-filter: blur(10px);
+  background: rgba(255,255,255,0.1);
+  box-shadow: 0 0 20px rgba(0,255,255,0.3);
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: scale(1.05);
+}
+
+button {
+  background: #00ff99;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.admin {
+  margin-top: 50px;
+}
+
+input {
+  padding: 10px;
+  margin: 5px;
+}
+
+footer {
+  margin-top: 50px;
+  font-size: 14px;
+}
